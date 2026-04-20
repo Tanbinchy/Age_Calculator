@@ -1,0 +1,108 @@
+/* General reset for margins and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+.container {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 30px 50px;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #ff6f61;
+}
+
+input[type="date"] {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 15px 0;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  transition: border 0.3s ease;
+}
+
+input[type="date"]:focus {
+  border: 2px solid #ff6f61;
+  outline: none;
+}
+
+button {
+  padding: 12px 25px;
+  margin: 10px 5px;
+  font-size: 16px;
+  color: white;
+  background: #ff6f61;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #ff3e2f;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(1);
+}
+
+button:disabled {
+  background: #ddd;
+  cursor: not-allowed;
+}
+
+/* For Error and Success Messages */
+.accepted,
+.not_accepted {
+  margin-top: 20px;
+  font-size: 18px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid;
+  width: 100%;
+  text-align: center;
+}
+
+.accepted {
+  background: #e0f7fa;
+  color: #00796b;
+  border-color: #00796b;
+}
+
+.not_accepted {
+  background: #ffebee;
+  color: #d32f2f;
+  border-color: #d32f2f;
+}
+
+p {
+  margin: 0;
+  font-size: 20px;
+}
+
+span {
+  font-weight: bold;
+  font-size: 24px;
+  color: #ff6f61;
+}
